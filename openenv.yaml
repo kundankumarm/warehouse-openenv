@@ -1,0 +1,24 @@
+name: warehouse-env
+description: Warehouse order fulfillment simulation
+
+actions:
+  type: object
+  properties:
+    action_type:
+      type: string
+
+observations:
+  type: object
+  properties:
+    orders_total:
+      type: integer
+    picked:
+      type: integer
+    packed:
+      type: integer
+    dispatched:
+      type: integer
+    errors:
+      type: integer
+    time:
+      type: integer
